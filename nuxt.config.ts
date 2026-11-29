@@ -36,4 +36,17 @@ export default defineNuxtConfig({
     'normalize.css',
     'assets/css/style.css',
   ],
+  vite: {
+    ssr: {
+      // Prerender was mixing pinia's CJS and ESM entries (two activePinia
+      // singletons), which crashed /projects during generate.
+      noExternal: ['pinia'],
+    },
+  },
+  nitro: {
+    preset: 'cloudflare_module',
+    prerender: {
+      routes: ['/', '/projects', '/contact', '/achievements'],
+    },
+  },
 })

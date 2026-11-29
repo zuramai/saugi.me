@@ -1,0 +1,16 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Must match the existing workers.dev hostname: saugi-me.saugi-dev.workers.dev
+  "name": "saugi-me",
+  "compatibility_date": "2025-07-15",
+  // Static site: `build` runs `nuxt generate`, so this directory holds the
+  // prerendered HTML. No `main` — this is an assets-only Worker.
+  "assets": {
+    "directory": ".output/public",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

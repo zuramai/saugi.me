@@ -4,6 +4,7 @@ node_modules
 .nitro
 .cache
 .output
+.wrangler
 .env
 dist
 .yarn

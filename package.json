@@ -4,9 +4,10 @@
   "packageManager": "pnpm@12.23.0",
   "scripts": {
     "dev": "nuxt dev",
-    "build": "nuxt build && jampack ./dist",
+    "build": "nuxt generate && jampack ./dist",
     "start": "nuxt preview",
-    "generate": "nuxt generate && jampack ./dist"
+    "generate": "nuxt generate && jampack ./dist",
+    "deploy": "wrangler deploy"
   },
   "devDependencies": {
     "@divriots/jampack": "^0.34.0",
