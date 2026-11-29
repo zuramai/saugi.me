@@ -1,6 +1,7 @@
 {
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@12.23.0",
   "scripts": {
     "dev": "nuxt dev",
     "build": "nuxt build && jampack ./dist",
@@ -19,7 +20,8 @@
     "normalize.css": "^8.0.1",
     "nuxt": "^4.7.0",
     "unplugin-icons": "^22.3.0",
-    "vue-gtag-next": "^1.14.0"
+    "vue-gtag-next": "^1.14.0",
+    "wrangler": "^4.169.0"
   },
   "dependencies": {
     "@iconify-json/mdi": "^1.2.3",
