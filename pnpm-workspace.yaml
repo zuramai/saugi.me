@@ -1,0 +1,7 @@
+allowBuilds:
+  '@parcel/watcher': true
+  '@swc/core': true
+  esbuild: true
+  sharp: true
+overrides:
+  '@vue/devtools-kit@7': 7.7.10
